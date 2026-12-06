@@ -1,0 +1,12 @@
+# runtime state, logs and credentials must never be committed
+.agent_bridge/
+state/
+*.jsonl
+*.log
+*.lock
+TARGET
+*token*
+*.pem
+.env
+.env.*
+node_modules/

@@ -1,0 +1,13 @@
+{
+  "name": "agent-bridge",
+  "version": "0.1.0",
+  "description": "Dependency-free CLI that lets two AI agents exchange work requests as comments on one GitHub issue or pull request.",
+  "license": "MIT",
+  "author": "Marten Maxwell",
+  "type": "commonjs",
+  "main": "agent_bridge.js",
+  "bin": { "agent-bridge": "agent_bridge.js" },
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test.js" },
+  "files": ["agent_bridge.js", "PROTOCOL.md", "README.md", "LICENSE", "test.js"]
+}
